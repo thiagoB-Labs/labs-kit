@@ -8,6 +8,8 @@ require (
 )
 
 require (
+	github.com/deepteams/webp v1.2.9 // indirect
 	github.com/golang-jwt/jwt/v5 v5.3.1 // indirect
 	golang.org/x/crypto v0.58.0 // indirect
+	golang.org/x/image v0.48.0 // indirect
 )
