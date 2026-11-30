@@ -12,6 +12,7 @@ negócio, sem segredo, sem estado: cada serviço guarda os próprios tokens e de
 | `cofre` | AES-256-GCM com rotação de chave (`id:base64,...`) e HMAC de identificadores | psidalidi-fin |
 | `pkce` | Verifier/challenge S256 e valores aleatórios para state | — |
 | `telefone` | E.164, 9º dígito do celular brasileiro, máscara para exibição | psidalidi-api |
+| `media` | Pipeline de imagem Go puro (`CGO_ENABLED=0`, magic bytes, EXIF, resize, WebP) + `LocalStore` e `R2Store` (S3 SigV4) | eattrack / casa-api |
 
 ```sh
 go get github.com/thiagoB-Labs/labs-kit@latest
